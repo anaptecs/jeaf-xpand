@@ -51,7 +51,7 @@
 	<properties>
 		<!-- EMF (Maven Central) -->
 		<emf.common.version>2.46.0</emf.common.version>
-		<emf.ecore.version>2.43.0</emf.ecore.version>
+		<emf.ecore.version>2.44.0</emf.ecore.version>
 		<emf.ecore.xmi.version>2.41.0</emf.ecore.xmi.version>
 		<emf.ecore2xml.version>2.14.0</emf.ecore2xml.version>
 		<!-- UML2 (not available on Maven Central, built by jeaf-uml2libs) -->
